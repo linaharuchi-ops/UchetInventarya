@@ -1,0 +1,13 @@
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\bin\Debug\SportInventoryApp.exe.config
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\bin\Debug\SportInventoryApp.exe
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\bin\Debug\SportInventoryApp.pdb
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.csproj.AssemblyReference.cache
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.EditForm.resources
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.IssueForm.resources
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.MainForm.resources
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.Properties.Resources.resources
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.csproj.GenerateResource.cache
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.csproj.CoreCompileInputs.cache
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.exe
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.pdb
+C:\Users\Anna\source\repos\SportInventoryApp\SportInventoryApp\obj\Debug\SportInventoryApp.exe.config
